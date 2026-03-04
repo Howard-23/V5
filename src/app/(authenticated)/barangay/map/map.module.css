@@ -1,0 +1,73 @@
+.page {
+  display: grid;
+  gap: 14px;
+}
+
+.header {
+  display: grid;
+  gap: 4px;
+}
+
+.title {
+  margin: 0;
+  color: #1f3f9f;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.subtitle {
+  margin: 0;
+  color: #425978;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.mapCard {
+  border: 1px solid #d8e2ef;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.06);
+}
+
+.map {
+  width: 100%;
+  min-height: 520px;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.legendItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #d5e0ef;
+  background: #f4f8ff;
+  color: #2f4c79;
+  border-radius: 999px;
+  padding: 7px 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #2f53c8;
+  box-shadow: 0 0 0 2px #ffffff;
+}
+
+@media (max-width: 900px) {
+  .title {
+    font-size: 22px;
+  }
+
+  .map {
+    min-height: 380px;
+  }
+}
